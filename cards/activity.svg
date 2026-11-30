@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="160" viewBox="0 0 860 160" role="img" aria-label="GitHub Activity — 207 contributions in the last year">
+  <title>GitHub Activity — 207 contributions in the last year</title>
+  <defs>
+
+    <linearGradient id="act-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0A12" />
+      <stop offset="55%" stop-color="#120D1A" />
+      <stop offset="100%" stop-color="#17111F" />
+    </linearGradient>
+    <radialGradient id="act-glow-pink" cx="88%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF4FA3" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="act-glow-purple" cx="12%" cy="95%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="act-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4FA3" />
+      <stop offset="55%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    
+  </defs>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(12px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 320; opacity: 0.2; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes growBar {
+        0% { transform: scaleY(0.02); opacity: 0; }
+        100% { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes popCell {
+        0% { opacity: 0; transform: scale(0.5); }
+        70% { opacity: 1; transform: scale(1.12); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.86); }
+      }
+      @keyframes nudgeArrow {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(3px, -3px); }
+      }
+      @keyframes ringPulse {
+        0% { opacity: 0.65; transform: scale(0.85); }
+        70% { opacity: 0; transform: scale(1.65); }
+        100% { opacity: 0; transform: scale(1.65); }
+      }
+      @keyframes tileRise {
+        0% { opacity: 0; transform: translateY(16px) rotate(-1.2deg); }
+        72% { opacity: 1; transform: translateY(-2px) rotate(0.3deg); }
+        100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+      }
+      .reveal {
+        opacity: 0;
+        animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .fade {
+        opacity: 0;
+        animation: fadeIn 0.55s ease-out forwards;
+      }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .arrow-nudge {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: nudgeArrow 2.8s ease-in-out infinite;
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+      
+    </style>
+    
+  <rect x="0.5" y="0.5" width="859" height="159" rx="16" fill="url(#act-bg)" stroke="#2E2140" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="158" rx="15" fill="url(#act-glow-pink)" />
+  <rect x="1" y="1" width="858" height="158" rx="15" fill="url(#act-glow-purple)" />
+
+  <g class="reveal" style="animation-delay:1.05s">
+      <circle cx="36" cy="30" r="3.2" fill="#FF4FA3" />
+  <text x="47" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.6" fill="#C084FC">GITHUB ACTIVITY TELEMETRY</text>
+  <text x="830" y="34" class="mono" font-size="11" fill="#AAA1B8" text-anchor="end">Nov 30, 2025 – Nov 30, 2026</text>
+  </g>
+
+  <g class="reveal" style="animation-delay:1.15s">
+    <rect x="32" y="54" width="150" height="84" rx="12"
+          fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <rect x="46" y="54" width="32" height="2.4" rx="1.2" fill="#FF4FA3" />
+    <text x="46" y="77" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#AAA1B8">TOTAL (12M)</text>
+      <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">15<set attributeName="opacity" to="1" begin="1.30s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">30<set attributeName="opacity" to="1" begin="1.35s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">44<set attributeName="opacity" to="1" begin="1.41s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">59<set attributeName="opacity" to="1" begin="1.46s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">74<set attributeName="opacity" to="1" begin="1.51s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">89<set attributeName="opacity" to="1" begin="1.57s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">104<set attributeName="opacity" to="1" begin="1.62s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">118<set attributeName="opacity" to="1" begin="1.68s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">133<set attributeName="opacity" to="1" begin="1.73s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">148<set attributeName="opacity" to="1" begin="1.78s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">163<set attributeName="opacity" to="1" begin="1.84s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">177<set attributeName="opacity" to="1" begin="1.89s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">192<set attributeName="opacity" to="1" begin="1.94s" dur="0.06s" /></text>
+  <text x="46" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">207<set attributeName="opacity" to="1" begin="2.00s" fill="freeze" /></text>
+    <text x="46" y="127" class="mono" font-size="9.5" fill="#6F6482">verified commits &amp; PRs</text>
+  </g>
+  <g class="reveal" style="animation-delay:1.23s">
+    <rect x="194" y="54" width="150" height="84" rx="12"
+          fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <rect x="208" y="54" width="32" height="2.4" rx="1.2" fill="#C084FC" />
+    <text x="208" y="77" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#AAA1B8">CURRENT STREAK</text>
+      <text x="208" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">0d<set attributeName="opacity" to="1" begin="1.38s" dur="0.16s" /></text>
+  <text x="208" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">1d<set attributeName="opacity" to="1" begin="1.53s" dur="0.16s" /></text>
+  <text x="208" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">2d<set attributeName="opacity" to="1" begin="1.68s" dur="0.16s" /></text>
+  <text x="208" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">3d<set attributeName="opacity" to="1" begin="1.83s" dur="0.16s" /></text>
+  <text x="208" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">4d<set attributeName="opacity" to="1" begin="1.98s" fill="freeze" /></text>
+    <text x="208" y="127" class="mono" font-size="9.5" fill="#6F6482">consecutive active days</text>
+  </g>
+  <g class="reveal" style="animation-delay:1.31s">
+    <rect x="356" y="54" width="150" height="84" rx="12"
+          fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <rect x="370" y="54" width="32" height="2.4" rx="1.2" fill="#8B5CF6" />
+    <text x="370" y="77" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#AAA1B8">LONGEST STREAK</text>
+      <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">0d<set attributeName="opacity" to="1" begin="1.46s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">1d<set attributeName="opacity" to="1" begin="1.57s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">2d<set attributeName="opacity" to="1" begin="1.67s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">3d<set attributeName="opacity" to="1" begin="1.78s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">4d<set attributeName="opacity" to="1" begin="1.89s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">5d<set attributeName="opacity" to="1" begin="2.00s" dur="0.12s" /></text>
+  <text x="370" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">6d<set attributeName="opacity" to="1" begin="2.10s" fill="freeze" /></text>
+    <text x="370" y="127" class="mono" font-size="9.5" fill="#6F6482">best unbroken run</text>
+  </g>
+  <g class="reveal" style="animation-delay:1.39s">
+    <rect x="518" y="54" width="150" height="84" rx="12"
+          fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <rect x="532" y="54" width="32" height="2.4" rx="1.2" fill="#C084FC" />
+    <text x="532" y="77" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#AAA1B8">ACTIVE DAYS</text>
+      <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">4<set attributeName="opacity" to="1" begin="1.54s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">9<set attributeName="opacity" to="1" begin="1.59s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">13<set attributeName="opacity" to="1" begin="1.65s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">17<set attributeName="opacity" to="1" begin="1.70s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">21<set attributeName="opacity" to="1" begin="1.75s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">26<set attributeName="opacity" to="1" begin="1.81s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">30<set attributeName="opacity" to="1" begin="1.86s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">34<set attributeName="opacity" to="1" begin="1.92s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">39<set attributeName="opacity" to="1" begin="1.97s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">43<set attributeName="opacity" to="1" begin="2.02s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">47<set attributeName="opacity" to="1" begin="2.08s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">51<set attributeName="opacity" to="1" begin="2.13s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">56<set attributeName="opacity" to="1" begin="2.18s" dur="0.06s" /></text>
+  <text x="532" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">60<set attributeName="opacity" to="1" begin="2.24s" fill="freeze" /></text>
+    <text x="532" y="127" class="mono" font-size="9.5" fill="#6F6482">days with contributions</text>
+  </g>
+  <g class="reveal" style="animation-delay:1.47s">
+    <rect x="680" y="54" width="150" height="84" rx="12"
+          fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <rect x="694" y="54" width="32" height="2.4" rx="1.2" fill="#FF4FA3" />
+    <text x="694" y="77" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#AAA1B8">BUSIEST DAY</text>
+      <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">1<set attributeName="opacity" to="1" begin="1.62s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">2<set attributeName="opacity" to="1" begin="1.67s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">3<set attributeName="opacity" to="1" begin="1.73s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">4<set attributeName="opacity" to="1" begin="1.78s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">5<set attributeName="opacity" to="1" begin="1.83s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">6<set attributeName="opacity" to="1" begin="1.89s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">8<set attributeName="opacity" to="1" begin="1.94s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">9<set attributeName="opacity" to="1" begin="2.00s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">10<set attributeName="opacity" to="1" begin="2.05s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">11<set attributeName="opacity" to="1" begin="2.10s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">12<set attributeName="opacity" to="1" begin="2.16s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">13<set attributeName="opacity" to="1" begin="2.21s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">14<set attributeName="opacity" to="1" begin="2.26s" dur="0.06s" /></text>
+  <text x="694" y="110" class="sans" font-size="27" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">15<set attributeName="opacity" to="1" begin="2.32s" fill="freeze" /></text>
+    <text x="694" y="127" class="mono" font-size="9.5" fill="#6F6482">Sep 22, 2026</text>
+  </g>
+</svg>

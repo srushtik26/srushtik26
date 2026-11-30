@@ -1,0 +1,231 @@
+{
+  "profile": {
+    "name": "Srushti Kadam",
+    "handle": "srushtik26",
+    "positioning": "AI Engineer | Software Developer | FinTech Builder",
+    "tagline": "Building intelligent products that turn complex ideas into real-world solutions.",
+    "portfolio": "https://srushti26.vercel.app/",
+    "github": "https://github.com/srushtik26",
+    "linkedin": "https://www.linkedin.com/in/srushti-kadam-838685259/",
+    "leetcode": "https://leetcode.com/u/Srushtikadam26/",
+    "email": "srushtikadam26.sk@gmail.com"
+  },
+  "projects": [
+    {
+      "id": "marketpulse",
+      "card_file": "project_marketpulse.svg",
+      "name": "MarketPulse",
+      "repo_full_name": "srushtik26/investment-news-briefing",
+      "category": "FINTECH \u00b7 AI PIPELINE",
+      "badge": "1,264 TESTS \u00b7 LIVE",
+      "tagline": "Automated Investment Committee News Briefing System",
+      "problem": "Eliminates financial news noise and LLM hallucinations via a 13-stage hybrid AI + deterministic Python pipeline with 20/20 validation checks and daily delivery.",
+      "stack": [
+        "Python",
+        "Gemini AI",
+        "FastAPI",
+        "SQLite",
+        "GitHub Actions"
+      ],
+      "github": "https://github.com/srushtik26/investment-news-briefing",
+      "demo": "https://plutus-news.vercel.app",
+      "accent": "pink"
+    },
+    {
+      "id": "portfolio",
+      "card_file": "project_portfolio.svg",
+      "name": "Portfolio Monitor",
+      "repo_full_name": "srushtik26/Portfolio-Monitor",
+      "category": "FINTECH \u00b7 FULL-STACK",
+      "badge": "NSE & BSE TERMINAL",
+      "tagline": "Institutional Equity Price-Monitoring & Target-Alert Terminal",
+      "problem": "Tracks Indian NSE/BSE equities with backend-enforced Base & Bull target triggers, cooldown/re-arm policies, and Docker + Caddy HTTPS deployment.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "github": "https://github.com/srushtik26/Portfolio-Monitor",
+      "demo": "",
+      "accent": "lavender"
+    },
+    {
+      "id": "acuvera",
+      "card_file": "project_acuvera.svg",
+      "name": "Acuvera",
+      "repo_full_name": "srushtik26/Acuvera",
+      "category": "HEALTHCARE AI \u00b7 HACKATHON WINNER",
+      "badge": "VIT CESA-VIT WINNER",
+      "tagline": "Emergency Department Triage & Workload-Aware Allocation Platform",
+      "problem": "6-engine clinical decision-support platform reducing ED triage bottlenecks with deterministic scoring, offline PWA sync, Hinglish voice dictation & LLM scribing.",
+      "stack": [
+        "React",
+        "Django",
+        "PostgreSQL",
+        "Groq LLM",
+        "PWA"
+      ],
+      "github": "https://github.com/srushtik26/Acuvera",
+      "demo": "",
+      "accent": "pink"
+    },
+    {
+      "id": "wolftor",
+      "card_file": "project_wolftor.svg",
+      "name": "Wolftor",
+      "repo_full_name": "Sparky17561/CodeCrusaders_OpenInnovation",
+      "category": "EDTECH AI \u00b7 1ST PLACE",
+      "badge": "HACKAURA 2025 \u00b7 1ST",
+      "tagline": "AI STEM Tutor Turning Equations into Visual Explanations",
+      "problem": "Transforms abstract math & science problems into interactive step-by-step animated visualizations powered by Wolfram Engine, Manim, and FastAPI.",
+      "stack": [
+        "React",
+        "Python",
+        "FastAPI",
+        "Wolfram",
+        "Manim"
+      ],
+      "github": "https://github.com/Sparky17561/CodeCrusaders_OpenInnovation",
+      "demo": "https://wolftor.vercel.app/",
+      "accent": "purple"
+    },
+    {
+      "id": "skillsync",
+      "card_file": "project_skillsync.svg",
+      "name": "SkillSync",
+      "repo_full_name": "srushtik26/SkillSync-Peer-Skill-Exchange-Platform",
+      "category": "FULL-STACK \u00b7 REAL-TIME",
+      "badge": "WEBRTC \u00b7 SOCKET.IO",
+      "tagline": "Peer-to-Peer Skill Exchange Platform with Live Video & Matching",
+      "problem": "Connects learners to swap teach/learn skills through compatibility matching, JWT auth, instant Socket.IO messaging, and peer-to-peer WebRTC video calls.",
+      "stack": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "WebRTC"
+      ],
+      "github": "https://github.com/srushtik26/SkillSync-Peer-Skill-Exchange-Platform",
+      "demo": "",
+      "accent": "lavender"
+    },
+    {
+      "id": "support_agent",
+      "card_file": "project_support_agent.svg",
+      "name": "AI Support Agent",
+      "repo_full_name": "srushtik26/Customer-Support-Agent-n8n-",
+      "category": "AGENTIC AI \u00b7 AUTOMATION",
+      "badge": "RAG \u00b7 PINECONE \u00b7 N8N",
+      "tagline": "Email-First RAG Customer Support Automation Workflow",
+      "problem": "Classifies inbound Gmail support threads, retrieves grounded knowledge from Pinecone via OpenAI embeddings, and dispatches verified contextual replies.",
+      "stack": [
+        "n8n",
+        "RAG",
+        "Pinecone",
+        "OpenAI",
+        "Docker"
+      ],
+      "github": "https://github.com/srushtik26/Customer-Support-Agent-n8n-",
+      "demo": "",
+      "accent": "purple"
+    }
+  ],
+  "achievements": [
+    {
+      "placement": "1st Place",
+      "event": "HackAura 2025",
+      "project": "Wolftor \u00b7 AI STEM Tutor",
+      "detail": "24-hour hackathon winner for AI-powered equation-to-animation learning",
+      "tag": "HA 2025",
+      "accent": "pink"
+    },
+    {
+      "placement": "Gold Trophy",
+      "event": "QCFI 2024",
+      "project": "SHIVA \u00b7 Voice Task Assistant",
+      "detail": "National quality & innovation recognition for Python voice automation",
+      "tag": "QCFI 2024",
+      "accent": "lavender"
+    },
+    {
+      "placement": "Winner",
+      "event": "HackFest Innov8 TMRW 2026",
+      "project": "Innovation & Technical Excellence",
+      "detail": "Recognized for end-to-end product engineering and technical execution",
+      "tag": "INNOV8 2026",
+      "accent": "purple"
+    },
+    {
+      "placement": "Winner",
+      "event": "VIT CESA-VIT Hackathon",
+      "project": "Acuvera \u00b7 AI ED Triage",
+      "detail": "Awarded top prize for 6-engine Emergency Department triage platform",
+      "tag": "CESA-VIT",
+      "accent": "pink"
+    }
+  ],
+  "tech_stack": [
+    {
+      "category": "Languages",
+      "items": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Spring Boot",
+        "Django",
+        "FastAPI",
+        "Node.js",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "AI & ML",
+      "items": [
+        "LLMs",
+        "Gemini AI",
+        "RAG",
+        "AI Agents",
+        "NLP",
+        "Prompt Eng."
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "HTML",
+        "CSS",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "MongoDB",
+        "Pinecone"
+      ]
+    },
+    {
+      "category": "Tools & Ops",
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "Docker",
+        "n8n",
+        "Power BI"
+      ]
+    }
+  ]
+}

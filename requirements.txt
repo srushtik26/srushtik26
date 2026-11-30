@@ -1,0 +1,4 @@
+# Zero mandatory third-party dependencies — all scripts run on Python 3.10+ standard library.
+# Optional (only if you later embed custom subsetted WOFF fonts):
+# fonttools>=4.50.0
+# brotli>=1.1.0

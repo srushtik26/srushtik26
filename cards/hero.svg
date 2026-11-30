@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="292" viewBox="0 0 860 292" role="img" aria-label="Srushti Kadam — AI Engineer, Software Developer, FinTech Builder">
+  <title>Srushti Kadam — AI Engineer, Software Developer, FinTech Builder</title>
+  <defs>
+
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0A12" />
+      <stop offset="55%" stop-color="#120D1A" />
+      <stop offset="100%" stop-color="#17111F" />
+    </linearGradient>
+    <radialGradient id="hero-glow-pink" cx="88%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#FF4FA3" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FF4FA3" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-glow-purple" cx="12%" cy="95%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hero-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4FA3" />
+      <stop offset="55%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    
+    <linearGradient id="hero-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8F5FC" />
+      <stop offset="35%" stop-color="#C084FC" />
+      <stop offset="50%" stop-color="#FF4FA3" />
+      <stop offset="65%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#F8F5FC" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="5.2s" repeatCount="indefinite" />
+    </linearGradient>
+    <pattern id="hero-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#241933" stroke-width="0.6" />
+    </pattern>
+    
+  </defs>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(12px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 320; opacity: 0.2; }
+        100% { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes growBar {
+        0% { transform: scaleY(0.02); opacity: 0; }
+        100% { transform: scaleY(1); opacity: 1; }
+      }
+      @keyframes popCell {
+        0% { opacity: 0; transform: scale(0.5); }
+        70% { opacity: 1; transform: scale(1.12); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.86); }
+      }
+      @keyframes nudgeArrow {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(3px, -3px); }
+      }
+      @keyframes ringPulse {
+        0% { opacity: 0.65; transform: scale(0.85); }
+        70% { opacity: 0; transform: scale(1.65); }
+        100% { opacity: 0; transform: scale(1.65); }
+      }
+      @keyframes tileRise {
+        0% { opacity: 0; transform: translateY(16px) rotate(-1.2deg); }
+        72% { opacity: 1; transform: translateY(-2px) rotate(0.3deg); }
+        100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+      }
+      .reveal {
+        opacity: 0;
+        animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .fade {
+        opacity: 0;
+        animation: fadeIn 0.55s ease-out forwards;
+      }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .arrow-nudge {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: nudgeArrow 2.8s ease-in-out infinite;
+      }
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      }
+      
+    </style>
+    
+  <rect x="0.5" y="0.5" width="859" height="291" rx="16" fill="url(#hero-bg)" stroke="#2E2140" stroke-width="1" />
+  <rect x="1" y="1" width="858" height="290" rx="15" fill="url(#hero-glow-pink)" />
+  <rect x="1" y="1" width="858" height="290" rx="15" fill="url(#hero-glow-purple)" />
+
+  <!-- Subtle technical dot/grid texture -->
+  <rect x="1" y="1" width="858" height="290" rx="15" fill="url(#hero-grid)" opacity="0.42" />
+
+  <!-- Top status prompt -->
+  <g class="reveal" style="animation-delay:0.05s">
+    <circle cx="40" cy="40" r="4.5" fill="#FF4FA3" class="pulse" />
+    <text x="54" y="44" class="mono" font-size="12" fill="#C084FC">~/srushtik26</text>
+    <text x="150" y="44" class="mono" font-size="11" fill="#6F6482">·</text>
+    <text x="164" y="44" class="mono" font-size="11.5" fill="#AAA1B8">Electronics &amp; CS · AI/ML Specialization</text>
+  </g>
+
+  <!-- Main Name Wordmark -->
+  <g class="reveal" style="animation-delay:0.16s">
+    <text x="36" y="106" class="sans" font-size="44" font-weight="800" letter-spacing="-0.8" fill="url(#hero-name-grad)">SRUSHTI KADAM</text>
+  </g>
+
+  <!-- Role Positioning -->
+  <g class="reveal" style="animation-delay:0.28s">
+    <text x="38" y="136" class="mono" font-size="13.5" font-weight="600" fill="#FF4FA3">AI Engineer</text>
+    <text x="135" y="136" class="mono" font-size="13.5" fill="#6F6482">|</text>
+    <text x="150" y="136" class="mono" font-size="13.5" font-weight="600" fill="#C084FC">Software Developer</text>
+    <text x="307" y="136" class="mono" font-size="13.5" fill="#6F6482">|</text>
+    <text x="322" y="136" class="mono" font-size="13.5" font-weight="600" fill="#F8F5FC">FinTech Builder</text>
+  </g>
+
+  <!-- Animated Accent Line -->
+  <line x1="38" y1="156" x2="288" y2="156" stroke="url(#hero-accent)" stroke-width="2.2"
+        stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="0"
+        style="animation: drawLine 0.9s cubic-bezier(0.22,1,0.36,1) 0.32s both;" />
+
+  <!-- Tagline -->
+  <g class="reveal" style="animation-delay:0.42s">
+    <text x="38" y="190" class="sans" font-size="15" fill="#AAA1B8">Building intelligent products that turn complex ideas</text>
+    <text x="38" y="212" class="sans" font-size="15" fill="#AAA1B8">into measurable real-world solutions.</text>
+  </g>
+
+  <!-- Footer quick-link pills inside hero -->
+  <g class="reveal" style="animation-delay:0.54s">
+    <rect x="38" y="236" width="178" height="30" rx="15" fill="#21172C" stroke="#FF4FA3" stroke-opacity="0.65" stroke-width="1" />
+    <text x="127" y="255" class="mono" font-size="11.5" fill="#FF4FA3" text-anchor="middle">srushti26.vercel.app ↗</text>
+
+    <rect x="226" y="236" width="154" height="30" rx="15" fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <text x="303" y="255" class="mono" font-size="11.5" fill="#F8F5FC" text-anchor="middle">github/srushtik26</text>
+  </g>
+
+  <!-- Right-side Terminal Profile Card (abstract developer dossier, no AI portrait) -->
+  <g class="reveal" style="animation-delay:0.36s">
+    <rect x="536" y="32" width="292" height="228" rx="14" fill="#17111F" stroke="#2E2140" stroke-width="1" />
+    <line x1="536" y1="64" x2="828" y2="64" stroke="#2E2140" stroke-width="1" />
+    <circle cx="556" cy="48" r="4.2" fill="#FF4FA3" />
+    <circle cx="571" cy="48" r="4.2" fill="#C084FC" />
+    <circle cx="586" cy="48" r="4.2" fill="#8B5CF6" />
+    <text x="812" y="52" class="mono" font-size="10.5" fill="#6F6482" text-anchor="end">profile.yml</text>
+
+    <text x="554" y="92" class="mono" font-size="11.5" fill="#C084FC">current:</text>
+    <text x="618" y="92" class="mono" font-size="11.5" fill="#F8F5FC">AI Automation @ Plutus</text>
+
+    <text x="554" y="118" class="mono" font-size="11.5" fill="#C084FC">prev:</text>
+    <text x="618" y="118" class="mono" font-size="11.5" fill="#F8F5FC">Java Intern @ BSE India</text>
+
+    <text x="554" y="144" class="mono" font-size="11.5" fill="#C084FC">awards:</text>
+    <text x="618" y="144" class="mono" font-size="11.5" fill="#FF4FA3">4× Hackathon Winner</text>
+
+    <text x="554" y="170" class="mono" font-size="11.5" fill="#C084FC">focus:</text>
+    <text x="618" y="170" class="mono" font-size="11.5" fill="#AAA1B8">AI · FinTech · Backend</text>
+
+    <line x1="554" y1="192" x2="810" y2="192" stroke="#241933" stroke-width="1" />
+
+    <text x="554" y="218" class="mono" font-size="10.5" fill="#6F6482">PUBLIC REPOS</text>
+    <text x="554" y="240" class="sans" font-size="20" font-weight="700" fill="#F8F5FC">20</text>
+
+    <text x="688" y="218" class="mono" font-size="10.5" fill="#6F6482">12M CONTRIBS</text>
+    <text x="688" y="240" class="sans" font-size="20" font-weight="700" fill="#FF4FA3">207</text>
+  </g>
+
+</svg>

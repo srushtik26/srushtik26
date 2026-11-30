@@ -1,0 +1,48 @@
+name: Update Profile README SVG Cards
+
+on:
+  schedule:
+    # Runs daily at 01:30 UTC (07:00 AM IST)
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch live GitHub contribution data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: srushtik26
+        run: python scripts/fetch_contributions.py
+
+      - name: Refresh project metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_project_data.py
+
+      - name: Render animated SVG cards
+        run: python scripts/render_readme_cards.py
+
+      - name: Commit updated data and SVG cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json data/projects.json cards/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh GitHub contribution metrics and SVG cards"
+            git push
+          fi
