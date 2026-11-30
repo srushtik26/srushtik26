@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept A — Midnight Developer | Srushti Kadam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0D0A12;
+    --surface: #17111F;
+    --surface-2: #21172C;
+    --border: #2E2140;
+    --pink: #FF4FA3;
+    --lavender: #C084FC;
+    --purple: #8B5CF6;
+    --white: #F8F5FC;
+    --muted: #AAA1B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #08060B;
+    color: var(--white);
+    font-family: 'Inter', system-ui, sans-serif;
+    padding: 36px 20px 72px;
+    line-height: 1.55;
+  }
+  .frame {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .concept-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background: rgba(255, 79, 163, 0.08);
+    border: 1px solid rgba(255, 79, 163, 0.35);
+    border-radius: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--pink);
+  }
+  .concept-banner a { color: var(--lavender); text-decoration: none; }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 32px;
+    position: relative;
+    overflow: hidden;
+    animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(600px circle at 90% -10%, rgba(255, 79, 163, 0.12), transparent 55%),
+                radial-gradient(500px circle at 10% 110%, rgba(139, 92, 246, 0.12), transparent 55%);
+    pointer-events: none;
+  }
+  .hero {
+    padding: 38px 36px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .prompt {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--lavender);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--pink);
+    box-shadow: 0 0 12px var(--pink);
+    animation: pulse 2.2s infinite;
+  }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 46px;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    background: linear-gradient(90deg, var(--white) 0%, var(--lavender) 55%, var(--pink) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+  .role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--pink);
+    margin-bottom: 14px;
+    letter-spacing: 0.02em;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 480px;
+    margin-bottom: 20px;
+  }
+  .accent-line {
+    height: 2px;
+    width: 140px;
+    background: linear-gradient(90deg, var(--pink), var(--lavender), transparent);
+    margin-bottom: 20px;
+  }
+  .hero-links {
+    display: flex; gap: 10px; flex-wrap: wrap;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px;
+  }
+  .pill {
+    padding: 7px 14px; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--border);
+    color: var(--white); text-decoration: none;
+  }
+  .pill.primary { border-color: rgba(255,79,163,0.5); color: var(--pink); }
+  .terminal-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .term-head {
+    display: flex; gap: 6px; margin-bottom: 12px;
+  }
+  .term-head span { width: 9px; height: 9px; border-radius: 50%; background: var(--border); }
+  .term-head span:first-child { background: var(--pink); }
+  .term-head span:nth-child(2) { background: var(--lavender); }
+  .term-head span:nth-child(3) { background: var(--purple); }
+  .kv { margin-bottom: 6px; }
+  .kv b { color: var(--lavender); font-weight: 500; }
+  .kv em { color: var(--white); font-style: normal; }
+
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    transition: transform 0.25s, border-color 0.25s;
+  }
+  .tile:hover { transform: translateY(-4px); border-color: var(--pink); }
+  .tile-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--pink); letter-spacing: 0.14em;
+  }
+  .tile-num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 36px; font-weight: 700; margin: 8px 0 4px;
+  }
+  .tile-desc { font-size: 13px; color: var(--muted); }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .stat-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
+  .stat-val { font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: var(--white); margin-top: 4px; }
+  .stat-val span { color: var(--pink); }
+
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--lavender); margin-bottom: 12px;
+  }
+  .projects {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  }
+  .proj {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px;
+  }
+  .proj-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+  .proj h3 { font-family: 'Space Grotesk', sans-serif; font-size: 18px; }
+  .badge {
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    padding: 3px 8px; border-radius: 999px;
+    background: rgba(255, 79, 163, 0.14); color: var(--pink);
+    border: 1px solid rgba(255, 79, 163, 0.35);
+  }
+  .proj p { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    padding: 3px 8px; border-radius: 6px;
+    background: var(--surface-2); color: var(--lavender);
+  }
+  .awards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .award {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 3px solid var(--pink); border-radius: 12px; padding: 14px 16px;
+  }
+  .award b { display: block; font-size: 14px; }
+  .award span { font-size: 12px; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="concept-banner">
+      <span>CONCEPT A — MIDNIGHT DEVELOPER (Technical · Telemetry · Subtle Terminal)</span>
+      <a href="./compare.html">← Back to Comparison</a>
+    </div>
+
+    <section class="card hero">
+      <div>
+        <div class="prompt"><span class="dot"></span> ~/srushtik26 · Mumbai, IN</div>
+        <h1>SRUSHTI KADAM</h1>
+        <div class="role">AI Engineer | Software Developer | FinTech Builder</div>
+        <div class="accent-line"></div>
+        <p class="tagline">Building intelligent products that turn complex ideas into real-world solutions.</p>
+        <div class="hero-links">
+          <a class="pill primary" href="https://srushti26.vercel.app/">srushti26.vercel.app ↗</a>
+          <a class="pill" href="https://github.com/srushtik26">github/srushtik26</a>
+          <a class="pill" href="https://www.linkedin.com/in/srushti-kadam-838685259/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="terminal-box">
+        <div class="term-head"><span></span><span></span><span></span></div>
+        <div class="kv"><b>role</b>: <em>AI Automation Intern @ Plutus</em></div>
+        <div class="kv"><b>prev</b>: <em>Java Intern @ BSE India</em></div>
+        <div class="kv"><b>focus</b>: <em>Agentic AI · FinTech · Backend</em></div>
+        <div class="kv"><b>wins</b>: <em>4× National Hackathon Winner</em></div>
+        <div class="kv"><b>repos</b>: <em>20 public · 207 contribs/yr</em></div>
+      </div>
+    </section>
+
+    <section class="tiles">
+      <div class="tile">
+        <div class="tile-kicker">01 / BUILD ↗</div>
+        <div class="tile-num">20</div>
+        <div class="tile-desc">Production AI pipelines, FinTech terminals & full-stack apps</div>
+      </div>
+      <div class="tile">
+        <div class="tile-kicker">02 / INNOVATE ↗</div>
+        <div class="tile-num">4×</div>
+        <div class="tile-desc">Hackathon wins across AI, STEM, healthcare & voice automation</div>
+      </div>
+      <div class="tile">
+        <div class="tile-kicker">03 / LEARN ↗</div>
+        <div class="tile-num">60d</div>
+        <div class="tile-desc">Active shipping days exploring LLMs, RAG, Java & system design</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label">Contribution Telemetry · Real GitHub Data</div>
+      <div class="stats-grid">
+        <div class="stat"><div class="stat-label">TOTAL (12M)</div><div class="stat-val">207<span>+</span></div></div>
+        <div class="stat"><div class="stat-label">ACTIVE DAYS</div><div class="stat-val">60</div></div>
+        <div class="stat"><div class="stat-label">BUSIEST DAY</div><div class="stat-val">15</div></div>
+        <div class="stat"><div class="stat-label">PEAK DATE</div><div class="stat-val" style="font-size:18px;margin-top:10px">Sep 22</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label">Featured Engineering Work</div>
+      <div class="projects">
+        <div class="proj">
+          <div class="proj-top"><h3>MarketPulse</h3><span class="badge">1,264 TESTS · LIVE</span></div>
+          <p>13-stage hybrid AI + deterministic Python investment news pipeline enforcing 20/20 validation gates.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Gemini AI</span><span class="tag">FastAPI</span><span class="tag">SQLite</span></div>
+        </div>
+        <div class="proj">
+          <div class="proj-top"><h3>Portfolio Monitor</h3><span class="badge">NSE & BSE</span></div>
+          <p>Institutional equity price-monitoring & target-alert terminal with backend-enforced trigger policies.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span></div>
+        </div>
+        <div class="proj">
+          <div class="proj-top"><h3>Acuvera</h3><span class="badge">CESA-VIT WINNER</span></div>
+          <p>6-engine Emergency Department triage & workload-aware doctor allocation platform with offline PWA sync.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">LLM</span></div>
+        </div>
+        <div class="proj">
+          <div class="proj-top"><h3>Wolftor</h3><span class="badge">HACKAURA 1ST</span></div>
+          <p>AI STEM tutor converting equations into animated Manim visual explanations and interactive lessons.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Manim</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-label">Verified Hackathon Achievements</div>
+      <div class="awards">
+        <div class="award"><b>1st Place · HackAura 2025</b><span>Wolftor · AI STEM Tutor</span></div>
+        <div class="award"><b>Gold Trophy · QCFI 2024</b><span>SHIVA · Voice Task Assistant</span></div>
+        <div class="award"><b>Winner · HackFest Innov8 TMRW 2026</b><span>Innovation & Technical Excellence</span></div>
+        <div class="award"><b>Winner · VIT CESA-VIT</b><span>Acuvera · AI ED Triage Platform</span></div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

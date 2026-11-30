@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Concept B — Editorial Engineer | Srushti Kadam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0D0A12;
+    --surface: #17111F;
+    --surface-2: #21172C;
+    --rule: #2A1F38;
+    --pink: #FF4FA3;
+    --lavender: #C084FC;
+    --purple: #8B5CF6;
+    --white: #F8F5FC;
+    --muted: #AAA1B8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #09070D;
+    color: var(--white);
+    font-family: 'Inter', system-ui, sans-serif;
+    padding: 36px 20px 72px;
+    line-height: 1.6;
+  }
+  .frame {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .concept-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    background: rgba(192, 132, 252, 0.08);
+    border: 1px solid rgba(192, 132, 252, 0.35);
+    border-radius: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--lavender);
+  }
+  .concept-banner a { color: var(--pink); text-decoration: none; }
+
+  .sheet {
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 44px 44px;
+  }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 14px;
+    margin-bottom: 32px;
+  }
+  .eyebrow span:last-child { color: var(--pink); }
+
+  h1 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 74px;
+    font-weight: 400;
+    line-height: 0.96;
+    letter-spacing: -0.02em;
+    color: var(--white);
+    margin-bottom: 16px;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--pink);
+  }
+  .lead {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 640px;
+    margin-bottom: 28px;
+  }
+  .meta-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-top: 1px solid var(--rule);
+    padding-top: 20px;
+    font-size: 13px;
+  }
+  .meta-row small {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--lavender);
+    margin-bottom: 4px;
+  }
+  .meta-row p { color: var(--white); }
+
+  .editorial-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .etile {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 168px;
+  }
+  .etile-top {
+    display: flex; justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted);
+  }
+  .etile h2 {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 42px; font-weight: 400; color: var(--white); margin: 10px 0 4px;
+  }
+  .etile h2 span { color: var(--pink); }
+  .etile p { font-size: 13px; color: var(--muted); }
+
+  .story-list { display: flex; flex-direction: column; }
+  .story {
+    display: grid;
+    grid-template-columns: 72px 1.2fr 1.6fr;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+  .story:last-child { border-bottom: none; padding-bottom: 0; }
+  .story-idx {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 36px; line-height: 1; color: var(--lavender);
+  }
+  .story h3 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+  .story .sub { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--pink); }
+  .story p { font-size: 14px; color: var(--muted); }
+
+  .award-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .acard {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 18px 16px;
+  }
+  .acard .place {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-size: 28px; color: var(--pink); line-height: 1.1; margin-bottom: 6px;
+  }
+  .acard .ev { font-size: 13px; font-weight: 600; color: var(--white); }
+  .acard .pr { font-size: 12px; color: var(--muted); margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div class="concept-banner">
+      <span>CONCEPT B — EDITORIAL ENGINEER (Serif Display · Magazine Rhythm · Minimal)</span>
+      <a href="./compare.html">← Back to Comparison</a>
+    </div>
+
+    <section class="sheet">
+      <div class="eyebrow">
+        <span>PORTFOLIO DOSSIER · SRUSHTIK26</span>
+        <span>AI · BACKEND · FINTECH</span>
+      </div>
+      <h1>Srushti <em>Kadam</em></h1>
+      <p class="lead">AI Engineer, Software Developer & FinTech Builder crafting intelligent systems that turn complex ideas into measurable real-world software.</p>
+      <div class="meta-row">
+        <div><small>CURRENTLY</small><p>AI Automation Intern · Plutus Wealth Management</p></div>
+        <div><small>PREVIOUSLY</small><p>Java Backend Intern · Bombay Stock Exchange (BSE)</p></div>
+        <div><small>RECOGNITION</small><p>4× Hackathon Winner · 207 GitHub Contributions</p></div>
+      </div>
+    </section>
+
+    <section class="editorial-tiles">
+      <div class="etile">
+        <div class="etile-top"><span>01 / BUILD</span><span>↗</span></div>
+        <h2>20<span>+</span></h2>
+        <p>AI pipelines, FinTech systems & full-stack repositories.</p>
+      </div>
+      <div class="etile">
+        <div class="etile-top"><span>02 / INNOVATE</span><span>↗</span></div>
+        <h2>4<span>×</span></h2>
+        <p>National & collegiate hackathon titles won across AI & STEM.</p>
+      </div>
+      <div class="etile">
+        <div class="etile-top"><span>03 / LEARN</span><span>↗</span></div>
+        <h2>60<span>d</span></h2>
+        <p>Active shipping days in LLMs, RAG, Java & systems engineering.</p>
+      </div>
+    </section>
+
+    <section class="sheet">
+      <div class="eyebrow">
+        <span>SELECTED ENGINEERING WORKS</span>
+        <span>01 — 04</span>
+      </div>
+      <div class="story-list">
+        <div class="story">
+          <div class="story-idx">01</div>
+          <div><h3>MarketPulse</h3><div class="sub">Python · Gemini AI · FastAPI · 1,264 Tests</div></div>
+          <p>Automated 13-stage investment committee news intelligence pipeline enforcing 20/20 deterministic validation checks and daily delivery.</p>
+        </div>
+        <div class="story">
+          <div class="story-idx">02</div>
+          <div><h3>Portfolio Monitor</h3><div class="sub">React · TypeScript · FastAPI · PostgreSQL</div></div>
+          <p>Institutional NSE & BSE equity price-monitoring terminal with backend-enforced Base/Bull target alerts and Docker/Caddy deployment.</p>
+        </div>
+        <div class="story">
+          <div class="story-idx">03</div>
+          <div><h3>Acuvera</h3><div class="sub">React · Django · PostgreSQL · VIT CESA-VIT Winner</div></div>
+          <p>6-engine Emergency Department triage & workload-aware doctor allocation platform featuring offline PWA sync and Hinglish voice dictation.</p>
+        </div>
+        <div class="story">
+          <div class="story-idx">04</div>
+          <div><h3>Wolftor</h3><div class="sub">React · Python · FastAPI · HackAura 1st Place</div></div>
+          <p>AI STEM tutor transforming equations into animated Manim visual explanations and interactive learning experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="award-strip">
+      <div class="acard"><div class="place">1st Place</div><div class="ev">HackAura 2025</div><div class="pr">Wolftor · AI STEM</div></div>
+      <div class="acard"><div class="place">Gold</div><div class="ev">QCFI 2024</div><div class="pr">SHIVA · Voice AI</div></div>
+      <div class="acard"><div class="place">Winner</div><div class="ev">HackFest Innov8</div><div class="pr">TMRW 2026</div></div>
+      <div class="acard"><div class="place">Winner</div><div class="ev">VIT CESA-VIT</div><div class="pr">Acuvera · Triage</div></div>
+    </section>
+  </div>
+</body>
+</html>
