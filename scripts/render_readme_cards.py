@@ -868,9 +868,6 @@ def main() -> None:
 
     outputs.update(render_three_tiles(contrib))
 
-    for idx, proj in enumerate(project_data["projects"]):
-        outputs[proj["card_file"]] = render_project_card(proj, idx)
-
     buttons = [
         ("btn_portfolio.svg", "Portfolio", "srushti26.vercel.app", "pink", 0.00),
         ("btn_github.svg", "GitHub", "@srushtik26", "lavender", 0.06),

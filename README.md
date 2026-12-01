@@ -32,33 +32,6 @@
 
 <br />
 
-<!-- Featured Engineering Projects -->
-<a href="https://github.com/srushtik26/investment-news-briefing">
-  <img src="./cards/project_marketpulse.svg" width="100%" alt="MarketPulse — Automated Investment Committee News Briefing System" />
-</a>
-
-<a href="https://github.com/srushtik26/Portfolio-Monitor">
-  <img src="./cards/project_portfolio.svg" width="100%" alt="Portfolio Monitor — Institutional NSE & BSE Price-Monitoring Terminal" />
-</a>
-
-<a href="https://github.com/srushtik26/Acuvera">
-  <img src="./cards/project_acuvera.svg" width="100%" alt="Acuvera — Emergency Department Triage & Workload-Aware Allocation Platform" />
-</a>
-
-<a href="https://github.com/Sparky17561/CodeCrusaders_OpenInnovation">
-  <img src="./cards/project_wolftor.svg" width="100%" alt="Wolftor — AI STEM Tutor (HackAura 2025 1st Place)" />
-</a>
-
-<a href="https://github.com/srushtik26/SkillSync-Peer-Skill-Exchange-Platform">
-  <img src="./cards/project_skillsync.svg" width="100%" alt="SkillSync — Peer-to-Peer Skill Exchange Platform" />
-</a>
-
-<a href="https://github.com/srushtik26/Customer-Support-Agent-n8n-">
-  <img src="./cards/project_support_agent.svg" width="100%" alt="AI Customer Support Agent — RAG + Pinecone + n8n Workflow" />
-</a>
-
-<br />
-
 <!-- Verified Technology Stack -->
 <img src="./cards/tech_stack.svg" width="100%" alt="Verified Technology Stack" />
 
