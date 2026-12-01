@@ -29,7 +29,10 @@
       ],
       "github": "https://github.com/srushtik26/investment-news-briefing",
       "demo": "https://plutus-news.vercel.app",
-      "accent": "pink"
+      "accent": "pink",
+      "stars": 1,
+      "language": "Python",
+      "updated_at": "2026-10-27"
     },
     {
       "id": "portfolio",
@@ -49,7 +52,10 @@
       ],
       "github": "https://github.com/srushtik26/Portfolio-Monitor",
       "demo": "",
-      "accent": "lavender"
+      "accent": "lavender",
+      "stars": 1,
+      "language": "Python",
+      "updated_at": "2026-11-12"
     },
     {
       "id": "acuvera",
@@ -69,7 +75,10 @@
       ],
       "github": "https://github.com/srushtik26/Acuvera",
       "demo": "",
-      "accent": "pink"
+      "accent": "pink",
+      "stars": 1,
+      "language": "JavaScript",
+      "updated_at": "2026-09-30"
     },
     {
       "id": "wolftor",
@@ -89,7 +98,10 @@
       ],
       "github": "https://github.com/Sparky17561/CodeCrusaders_OpenInnovation",
       "demo": "https://wolftor.vercel.app/",
-      "accent": "purple"
+      "accent": "purple",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2025-10-08"
     },
     {
       "id": "skillsync",
@@ -109,7 +121,10 @@
       ],
       "github": "https://github.com/srushtik26/SkillSync-Peer-Skill-Exchange-Platform",
       "demo": "",
-      "accent": "lavender"
+      "accent": "lavender",
+      "stars": 0,
+      "language": "JavaScript",
+      "updated_at": "2025-12-05"
     },
     {
       "id": "support_agent",
@@ -129,7 +144,10 @@
       ],
       "github": "https://github.com/srushtik26/Customer-Support-Agent-n8n-",
       "demo": "",
-      "accent": "purple"
+      "accent": "purple",
+      "stars": 0,
+      "language": "",
+      "updated_at": "2026-05-21"
     }
   ],
   "achievements": [
