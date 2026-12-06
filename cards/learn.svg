@@ -126,20 +126,20 @@
     </g>
 
     <!-- Count-up verified metric -->
-      <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">5d<set attributeName="opacity" to="1" begin="2.88s" dur="0.06s" /></text>
+      <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">4d<set attributeName="opacity" to="1" begin="2.88s" dur="0.06s" /></text>
   <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">9d<set attributeName="opacity" to="1" begin="2.93s" dur="0.06s" /></text>
   <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">14d<set attributeName="opacity" to="1" begin="2.99s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">19d<set attributeName="opacity" to="1" begin="3.04s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">23d<set attributeName="opacity" to="1" begin="3.09s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">28d<set attributeName="opacity" to="1" begin="3.15s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">18d<set attributeName="opacity" to="1" begin="3.04s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">22d<set attributeName="opacity" to="1" begin="3.09s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">27d<set attributeName="opacity" to="1" begin="3.15s" dur="0.06s" /></text>
   <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">32d<set attributeName="opacity" to="1" begin="3.20s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">37d<set attributeName="opacity" to="1" begin="3.25s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">42d<set attributeName="opacity" to="1" begin="3.31s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">46d<set attributeName="opacity" to="1" begin="3.36s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">51d<set attributeName="opacity" to="1" begin="3.42s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">56d<set attributeName="opacity" to="1" begin="3.47s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">60d<set attributeName="opacity" to="1" begin="3.52s" dur="0.06s" /></text>
-  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">65d<set attributeName="opacity" to="1" begin="3.58s" fill="freeze" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">36d<set attributeName="opacity" to="1" begin="3.25s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">40d<set attributeName="opacity" to="1" begin="3.31s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">45d<set attributeName="opacity" to="1" begin="3.36s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">50d<set attributeName="opacity" to="1" begin="3.42s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">54d<set attributeName="opacity" to="1" begin="3.47s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">58d<set attributeName="opacity" to="1" begin="3.52s" dur="0.06s" /></text>
+  <text x="20" y="96" class="sans" font-size="38" font-weight="700" fill="#F8F5FC" text-anchor="start" opacity="0">63d<set attributeName="opacity" to="1" begin="3.58s" fill="freeze" /></text>
     <text x="20" y="116" class="mono" font-size="10.5" fill="#8B5CF6">active shipping days</text>
 
     <line x1="20" y1="130" x2="258" y2="130" stroke="#241933" stroke-width="1" />

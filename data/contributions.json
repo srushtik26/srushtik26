@@ -1,14 +1,14 @@
 {
   "username": "srushtik26",
-  "generated_at": "2026-12-05T09:26:08Z",
+  "generated_at": "2026-12-06T09:05:47Z",
   "date_range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
   "public_repos": 21,
-  "total_contributions": 218,
-  "active_days": 65,
-  "current_streak": 9,
+  "total_contributions": 211,
+  "active_days": 63,
+  "current_streak": 0,
   "longest_streak": 9,
   "longest_streak_range": {
     "start": "2026-11-26",
@@ -86,41 +86,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 6,
-      "level": 3
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1938,6 +1903,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
