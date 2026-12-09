@@ -37,11 +37,6 @@
 
 <br />
 
-<!-- Verified Hackathon Achievements -->
-<img src="./cards/achievements.svg" width="100%" alt="Verified Hackathon Achievements — 4x Winner" />
-
-<br />
-
 <!-- Final Connect CTA -->
 <img src="./cards/connect.svg" width="100%" alt="Let's build something intelligent." />
 

@@ -862,7 +862,6 @@ def main() -> None:
         "contributions.svg": render_contributions_graph(contrib),
         "monthly.svg": render_monthly_chart(contrib),
         "tech_stack.svg": render_tech_stack(project_data["tech_stack"]),
-        "achievements.svg": render_achievements(project_data["achievements"]),
         "connect.svg": render_connect_banner(),
     }
 

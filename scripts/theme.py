@@ -67,8 +67,7 @@ class Timeline:
     monthly: float = 1.95
     tiles: float = 2.35
     tech_stack: float = 2.85
-    achievements: float = 3.25
-    connect: float = 3.65
+    connect: float = 3.25
 
 
 TIMELINE = Timeline()

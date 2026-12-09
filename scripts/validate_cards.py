@@ -15,7 +15,7 @@ CONTRIB_PATH = ROOT / "data" / "contributions.json"
 
 def main() -> None:
     cards = sorted(CARDS_DIR.glob("*.svg"))
-    assert len(cards) == 16, f"Expected 16 SVG cards, found {len(cards)}"
+    assert len(cards) == 15, f"Expected 15 SVG cards, found {len(cards)}"
 
     for card in cards:
         raw = card.read_text(encoding="utf-8")
@@ -27,7 +27,7 @@ def main() -> None:
     refs = re.findall(r"\./cards/([a-z0-9_]+\.svg)", readme)
     missing = [r for r in refs if not (CARDS_DIR / r).exists()]
     assert not missing, f"README references missing SVG files: {missing}"
-    assert len(refs) == 16, f"Expected 16 card references in README.md, found {len(refs)}"
+    assert len(refs) == 15, f"Expected 15 card references in README.md, found {len(refs)}"
 
     contrib = json.loads(CONTRIB_PATH.read_text(encoding="utf-8"))
     print(
