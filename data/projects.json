@@ -29,10 +29,7 @@
       ],
       "github": "https://github.com/srushtik26/investment-news-briefing",
       "demo": "https://plutus-news.vercel.app",
-      "accent": "pink",
-      "stars": 1,
-      "language": "Python",
-      "updated_at": "2026-12-14"
+      "accent": "pink"
     },
     {
       "id": "portfolio",
@@ -52,10 +49,7 @@
       ],
       "github": "https://github.com/srushtik26/Portfolio-Monitor",
       "demo": "",
-      "accent": "lavender",
-      "stars": 1,
-      "language": "Python",
-      "updated_at": "2026-11-12"
+      "accent": "lavender"
     },
     {
       "id": "acuvera",
